@@ -9,7 +9,7 @@
 		<Optimize>true</Optimize>
 		<DebugType>full</DebugType>
 		<ErrorReport>prompt</ErrorReport>
-		<OutputPath>..\..\1.6\Assemblies\</OutputPath>
+		<OutputPath>..\..\1.7\Assemblies\</OutputPath>
 		<AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
 		<PublicizeAsReferenceAssemblies>false</PublicizeAsReferenceAssemblies>
 		<WarningLevel>5</WarningLevel>
@@ -23,7 +23,7 @@
 		</PackageReference>
 		<Publicize Include="Assembly-CSharp" />
 		<Reference Include="IHoldMultipleThings">
-			<HintPath>..\..\1.6\Assemblies\IHoldMultipleThings.dll</HintPath>
+			<HintPath>..\..\1.7\Assemblies\IHoldMultipleThings.dll</HintPath>
 		</Reference>
 		<!--Reference Include="Assembly-CSharp">
 			<HintPath>..\..\..\..\RimWorldWin64_Data\Managed\Assembly-CSharp.dll</HintPath>

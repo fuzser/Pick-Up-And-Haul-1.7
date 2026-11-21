@@ -39,14 +39,18 @@ public class JobDriver_HaulToInventory : JobDriver
 				var thing = actor.CurJob.GetTarget(TargetIndex.A).Thing;
 				Toils_Haul.ErrorCheckForCarry(actor, thing);
 
-				//get max we can pick up
+				// The stack may have changed after the job was created (for example, another
+				// pawn can take items from it). Always clamp against the live stack count
+				// immediately before SplitOff so a stale job count cannot overdraw the stack.
 				var countToPickUp = Mathf.Min(job.count, MassUtility.CountToPickUpUntilOverEncumbered(actor, thing));
-				Log.Message($"{actor} is hauling to inventory {thing}:{countToPickUp}");
 
 				if (ModCompatibilityCheck.CombatExtendedIsActive)
 				{
 					countToPickUp = CompatHelper.CanFitInInventory(pawn, thing);
 				}
+
+				countToPickUp = Mathf.Min(countToPickUp, thing.stackCount);
+				Log.Message($"{actor} is hauling to inventory {thing}:{countToPickUp}");
 
 				if (countToPickUp > 0)
 				{

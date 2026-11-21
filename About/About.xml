@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <ModMetaData>
-	<name>Pick Up And Haul</name>
-	<author>Mehni</author>
+	<name>Pick Up And Haul (1.7 Fix)</name>
+	<author>Mehni (original); worldleader (1.7 update)</author>
 	<supportedVersions>
 		<li>1.0</li>
 		<li>1.1</li>
@@ -10,8 +10,9 @@
 		<li>1.4</li>
 		<li>1.5</li>
 		<li>1.6</li>
+		<li>1.7</li>
 	</supportedVersions>
-	<packageId>Mehni.PickUpAndHaul</packageId>
+	<packageId>worldleader.PickUpAndHaul</packageId>
 	<modDependenciesByVersion>
 		<v1.1>
 			<li>
@@ -61,12 +62,24 @@
 				<downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl>
 			</li>
 		</v1.6>
+		<v1.7>
+			<li>
+				<packageId>brrainz.harmony</packageId>
+				<displayName>Harmony</displayName>
+				<steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+				<downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl>
+			</li>
+		</v1.7>
 	</modDependenciesByVersion>
 	<loadAfter>
 		<li>brrainz.harmony</li>
 	</loadAfter>
 	<url>https://ludeon.com/forums/index.php?topic=35832</url>
-	<description>"Greatest hauling mod ever" - Chicken Plucker
+	<description>&lt;b&gt;Unofficial RimWorld 1.7 compatibility update by worldleader.&lt;/b&gt;
+
+Original mod and source code by Mehni. This update preserves the original MIT license and credits. It fixes a hauling race condition where a pawn could try to split more items than remained in a stack.
+
+"Greatest hauling mod ever" - Chicken Plucker
 
 	 v1.1.2¼
 
@@ -94,6 +107,7 @@ Fully compatible with Combat Extended. &lt;size=20&gt;Credits and thanks:&lt;/si
 Ludeon: https://ludeon.com/forums/index.php?topic=35832
 Steam: http://steamcommunity.com/sharedfiles/filedetails/?id=1279012058
 GitHub: https://github.com/Mehni/PickUpAndHaul/releases
+1.7 update source: https://github.com/fuzser/Pick-Up-And-Haul-1.7
 
 	</description>
 </ModMetaData>

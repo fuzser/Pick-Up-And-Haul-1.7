@@ -1,4 +1,15 @@
-# PickUpAndHaul
+# Pick Up And Haul (1.7 Fix)
+
+Unofficial RimWorld 1.7 compatibility update maintained by **worldleader**.
+
+The original mod and source code are by **Mehni**. This repository preserves the original MIT license and all original contributor credits. Original project: [Mehni/PickUpAndHaul](https://github.com/Mehni/PickUpAndHaul).
+
+## 1.7 update
+
+- Adds RimWorld 1.7 metadata and assemblies.
+- Fixes a race condition where a hauling job could call `SplitOff` with a stale count larger than the stack that remained.
+- Uses package ID `worldleader.PickUpAndHaul` so it does not impersonate or overwrite the original mod.
+
 "Greatest hauling mod ever" - Chicken Plucker
 
 Colonists will gather stuff in their inventory, then haul it all to a stockpile.
