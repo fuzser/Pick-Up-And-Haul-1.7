@@ -8,7 +8,7 @@ The original mod and source code are by **Mehni**. This repository preserves the
 
 - Adds RimWorld 1.7 metadata and assemblies.
 - Fixes a race condition where a hauling job could call `SplitOff` with a stale count larger than the stack that remained.
-- Retains the original package ID `Mehni.PickUpAndHaul` so existing dependencies and saved mod lists recognize this edition. Do not enable it together with another Pick Up And Haul copy.
+- Uses the independent package ID `worldleader.PickUpAndHaul`. Do not enable it together with another Pick Up And Haul copy.
 
 "Greatest hauling mod ever" - Chicken Plucker
 

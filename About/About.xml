@@ -12,7 +12,7 @@
 		<li>1.6</li>
 		<li>1.7</li>
 	</supportedVersions>
-	<packageId>Mehni.PickUpAndHaul</packageId>
+	<packageId>worldleader.PickUpAndHaul</packageId>
 	<modDependenciesByVersion>
 		<v1.1>
 			<li>
